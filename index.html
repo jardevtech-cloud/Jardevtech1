@@ -1,0 +1,1469 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JardevTech | Digital Solutions</title>
+<meta name="description" content="JardevTech builds professional websites, software systems and digital experiences.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --blue: #1769e8;
+  --dark: #111827;
+  --muted: #667085;
+  --light: #f5f8fc;
+  --border: #e7eaf0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  color: var(--dark);
+  line-height: 1.65;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: min(1160px, calc(100% - 40px));
+  margin: auto;
+}
+
+h1, h2, h3 {
+  font-family: "Manrope", sans-serif;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin: 15px 0;
+}
+
+.eyebrow {
+  color: var(--blue);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-intro {
+  color: var(--muted);
+  max-width: 650px;
+}
+
+section {
+  padding: 90px 0;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 21px;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: .25s;
+}
+
+.btn-primary {
+  background: var(--blue);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #0e4fb8;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid #ccd5e2;
+  background: white;
+}
+
+.btn-outline:hover {
+  color: var(--blue);
+  border-color: var(--blue);
+}
+
+/* HEADER */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255,255,255,.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-wrap {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 800 23px "Manrope", sans-serif;
+}
+
+.brand img {
+  width: 43px;
+  height: 43px;
+  object-fit: contain;
+}
+
+.brand span span {
+  color: var(--blue);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 28px;
+}
+
+.nav-links a {
+  color: #475467;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: var(--blue);
+}
+
+.menu-toggle {
+  display: none;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--dark);
+  margin: 5px;
+  transition: .2s;
+}
+
+/* HERO */
+
+.hero {
+  padding: 105px 0;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(23,105,232,.12), transparent 30%),
+    linear-gradient(180deg, white, #fbfdff);
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: clamp(43px, 6vw, 78px);
+  margin: 20px 0;
+  max-width: 750px;
+}
+
+.hero h1 span {
+  color: var(--blue);
+}
+
+.hero-copy {
+  color: var(--muted);
+  font-size: 18px;
+  max-width: 590px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.hero-note {
+  color: #7b8494;
+  font-size: 13px;
+  margin-top: 25px;
+}
+
+.hero-visual {
+  position: relative;
+  min-height: 380px;
+  display: grid;
+  place-items: center;
+}
+
+.visual-panel {
+  width: 100%;
+  max-width: 440px;
+  min-height: 330px;
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: white;
+  box-shadow: 0 20px 60px rgba(20,38,70,.10);
+  transform: rotate(2deg);
+}
+
+.visual-dots {
+  display: flex;
+  gap: 7px;
+  margin-bottom: 30px;
+}
+
+.visual-dots i {
+  width: 8px;
+  height: 8px;
+  background: #d5dce8;
+  border-radius: 50%;
+}
+
+.visual-panel h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.visual-panel p {
+  color: var(--muted);
+}
+
+.visual-bars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.visual-bar {
+  height: 85px;
+  border-radius: 12px;
+  background: #eaf2ff;
+  position: relative;
+}
+
+.visual-bar:nth-child(2),
+.visual-bar:nth-child(3) {
+  background: #f2f5f9;
+}
+
+.visual-bar::after {
+  content: "";
+  position: absolute;
+  left: 15px;
+  right: 35%;
+  bottom: 15px;
+  height: 7px;
+  border-radius: 8px;
+  background: #b7d2ff;
+  box-shadow: 0 -15px 0 #d1e2ff, 0 -30px 0 #d1e2ff;
+}
+
+.float-tag {
+  position: absolute;
+  background: white;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(20,38,70,.10);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.float-tag.one {
+  top: 15px;
+  right: 0;
+  color: var(--blue);
+}
+
+.float-tag.two {
+  bottom: 10px;
+  left: 0;
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+  padding: 23px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.trust-inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  color: #7a8494;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 65px;
+}
+
+.about-aside {
+  background: var(--light);
+  padding: 30px;
+  border-radius: 18px;
+  margin-top: 25px;
+}
+
+.about-aside strong {
+  color: var(--blue);
+  font: 800 40px "Manrope", sans-serif;
+}
+
+.about-aside p,
+.about-copy p {
+  color: var(--muted);
+}
+
+.about-copy p {
+  margin-bottom: 18px;
+}
+
+.values {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.value {
+  border: 1px solid var(--border);
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* SERVICES */
+
+.services-section,
+.projects-section,
+.contact-section {
+  background: var(--light);
+}
+
+.section-head {
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.service-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 27px;
+  transition: .25s;
+}
+
+.service-card:hover,
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 45px rgba(20,38,70,.10);
+}
+
+.service-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #eaf2ff;
+  color: var(--blue);
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* PROJECTS */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  display: block;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 27px;
+  transition: .25s;
+}
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.project-mark {
+  width: 52px;
+  height: 52px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  background: #eaf2ff;
+  color: var(--blue);
+  font-weight: 800;
+}
+
+.project-status {
+  font-size: 11px;
+  text-transform: uppercase;
+  font-weight: 800;
+  color: #16734a;
+  background: #e8f7ef;
+  padding: 6px 10px;
+  border-radius: 30px;
+}
+
+.project-status.progress {
+  color: #946200;
+  background: #fff5d9;
+}
+
+.project-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.project-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.project-link {
+  display: inline-block;
+  color: var(--blue);
+  font-weight: 700;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.project-note {
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* PROCESS */
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.step-number {
+  color: var(--blue);
+  font: 800 32px "Manrope", sans-serif;
+  margin-bottom: 18px;
+}
+
+.step h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.step p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* FOUNDER */
+
+.founder-card {
+  display: grid;
+  grid-template-columns: .55fr 1.45fr;
+  gap: 40px;
+  align-items: center;
+  padding: 38px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+}
+
+.founder-avatar {
+  width: 100%;
+  max-width: 320px;
+  height: 380px;
+  margin: auto;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #f1f5f9;
+}
+
+.founder-avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 20%;
+}
+.founder-card p {
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 55px;
+}
+
+.contact-details {
+  margin-top: 27px;
+  display: grid;
+  gap: 18px;
+}
+
+.contact-item {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  color: #475467;
+}
+
+.contact-item b {
+  display: block;
+  color: var(--dark);
+  font-size: 14px;
+}
+
+.contact-form {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  padding: 28px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.field {
+  margin-bottom: 15px;
+}
+
+.field label {
+  display: block;
+  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce2eb;
+  border-radius: 8px;
+  font: inherit;
+  outline: none;
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(23,105,232,.1);
+}
+
+.field textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+.form-hint {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #101828;
+  color: white;
+  padding: 55px 0 22px;
+}
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 35px;
+  padding-bottom: 35px;
+}
+
+.footer-brand p {
+  max-width: 350px;
+  color: #aab4c3;
+  margin-top: 14px;
+  font-size: 14px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.footer-links a {
+  color: #c6cfdb;
+  font-size: 14px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #293446;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #9aa6b5;
+  font-size: 12px;
+}
+
+.whatsapp {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 900;
+  background: #20b968;
+  color: white;
+  border-radius: 50px;
+  padding: 13px 18px;
+  font-weight: 800;
+  box-shadow: 0 8px 25px rgba(0,0,0,.18);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .hero-grid,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    max-width: 550px;
+    width: 100%;
+    margin: auto;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .container {
+    width: calc(100% - 30px);
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 70px;
+    background: white;
+    padding: 18px 25px;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 15px 25px rgba(20,38,70,.08);
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 12px 0;
+  }
+
+  .menu-toggle.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .hero {
+    padding: 75px 0 65px;
+  }
+
+  section {
+    padding: 70px 0;
+  }
+
+  .cards,
+  .project-grid,
+  .process-grid,
+  .values {
+    grid-template-columns: 1fr;
+  }
+
+  .founder-card {
+    grid-template-columns: 1fr;
+    padding: 23px;
+  }
+
+  .founder-avatar {
+    min-height: 160px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-main,
+  .footer-bottom {
+    flex-direction: column;
+  }
+
+  .whatsapp {
+    right: 14px;
+    bottom: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+
+    <a class="brand" href="#home">
+      <img src="assets/logo.png" alt="JardevTech logo" onerror="this.style.display='none'">
+      <span>Jardev<span>Tech</span></span>
+    </a>
+
+    <button class="menu-toggle" id="menuButton"
+      aria-label="Open navigation"
+      aria-expanded="false"
+      aria-controls="navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links" id="navigation">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#process">Our Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a class="btn btn-primary nav-cta" href="#contact">Start a project ↗</a>
+
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div>
+      <span class="eyebrow">Digital solutions · Uganda</span>
+
+      <h1>
+        We build digital solutions for a
+        <span>world that moves.</span>
+      </h1>
+
+      <p class="hero-copy">
+        JardevTech helps businesses and organisations move forward
+        with thoughtful websites, dependable software and digital
+        experiences designed around real needs.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">Explore our work ↗</a>
+        <a class="btn btn-outline" href="#contact">Let's talk</a>
+      </div>
+
+      <p class="hero-note">
+        Strategy · Design · Development · Ongoing support
+      </p>
+    </div>
+
+    <div class="hero-visual">
+      <div class="float-tag one">Built around your goals</div>
+
+      <div class="visual-panel">
+        <div class="visual-dots">
+          <i></i><i></i><i></i>
+        </div>
+
+        <h3>Ideas into digital reality.</h3>
+        <p>
+          Clear experiences. Useful technology.
+          Better ways to work.
+        </p>
+
+        <div class="visual-bars">
+          <div class="visual-bar"></div>
+          <div class="visual-bar"></div>
+          <div class="visual-bar"></div>
+          <div class="visual-bar"></div>
+        </div>
+      </div>
+
+      <div class="float-tag two">Design with purpose ✦</div>
+    </div>
+
+  </div>
+</section>
+
+<div class="trust-strip">
+  <div class="container trust-inner">
+    <span>WEBSITE DEVELOPMENT</span>
+    <span>SOFTWARE & SYSTEMS</span>
+    <span>UI / UX DESIGN</span>
+    <span>TECHNOLOGY SUPPORT</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="container about-grid">
+
+    <div>
+      <span class="eyebrow">Who we are</span>
+
+      <h2>
+        Technology should make work simpler —
+        and possibilities bigger.
+      </h2>
+
+      <div class="about-aside">
+        <strong>JardevTech</strong>
+        <p>
+          A digital solutions company focused on building practical,
+          reliable and professional technology for people,
+          businesses and organisations.
+        </p>
+      </div>
+    </div>
+
+    <div class="about-copy">
+      <p>
+        We bring together design, development and problem-solving
+        to create digital tools that serve a clear purpose.
+        From a first website to a custom management system,
+        our focus is on understanding the challenge before
+        choosing the technology.
+      </p>
+
+      <p>
+        Our approach is collaborative and straightforward:
+        listen carefully, plan thoughtfully, build responsibly
+        and support the solution as it grows.
+      </p>
+
+      <div class="values">
+        <div class="value">Purposeful design</div>
+        <div class="value">Practical innovation</div>
+        <div class="value">Reliable delivery</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="services-section" id="services">
+  <div class="container">
+
+    <div class="section-head">
+      <span class="eyebrow">What we do</span>
+      <h2>Digital services built around your needs.</h2>
+      <p class="section-intro">
+        Whether you are starting from scratch or improving
+        an existing process, we help you choose and build
+        the right digital solution.
+      </p>
+    </div>
+
+    <div class="cards">
+
+      <article class="service-card">
+        <div class="service-icon">⌘</div>
+        <h3>Website Development</h3>
+        <p>
+          Responsive business, organisation, portfolio and
+          e-commerce websites that present your work clearly
+          and help people take action.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">▣</div>
+        <h3>Software & Management Systems</h3>
+        <p>
+          Custom dashboards, registration platforms, databases
+          and workflow tools that help teams manage information
+          efficiently.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">▱</div>
+        <h3>Mobile Applications</h3>
+        <p>
+          Mobile-first application experiences that make
+          services and information more accessible to users.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">✳</div>
+        <h3>UI / UX Design</h3>
+        <p>
+          Clean interfaces and considered user journeys
+          that make digital products easier and more
+          enjoyable to use.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">⚙</div>
+        <h3>IT & Technical Support</h3>
+        <p>
+          Technical assistance, website maintenance,
+          updates and troubleshooting to keep your
+          digital tools working.
+        </p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">↗</div>
+        <h3>Digital & Administrative Solutions</h3>
+        <p>
+          Digital forms, online records, documentation
+          and tools that reduce repetitive work and
+          improve organisation.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="projects-section" id="projects">
+  <div class="container">
+
+    <div class="section-head">
+      <span class="eyebrow">Selected work</span>
+      <h2>Projects and partnerships.</h2>
+      <p class="section-intro">
+        A growing portfolio of digital work supporting
+        organisations and communities.
+      </p>
+    </div>
+
+    <div class="project-grid">
+
+      <a class="project-card"
+         href="https://makindyescout.site"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="project-top">
+          <div class="project-mark">MSC</div>
+          <span class="project-status">Live website</span>
+        </div>
+
+        <h3>Makindye Scout Council</h3>
+        <p>
+          Digital presence for scouting activities,
+          information and community engagement.
+        </p>
+        <span class="project-link">Visit website ↗</span>
+      </a>
+
+      <a class="project-card" href="#contact">
+        <div class="project-top">
+          <div class="project-mark">AEU</div>
+          <span class="project-status">Project work</span>
+        </div>
+
+        <h3>All Eyes on Us Uganda</h3>
+        <p>
+          Website project supporting a youth-focused
+          organisation working through arts, talent
+          and community programmes.
+        </p>
+        <span class="project-link">Ask about this project ↗</span>
+      </a>
+
+      <a class="project-card"
+         href="https://westscoutsuganda.site"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="project-top">
+          <div class="project-mark">WSU</div>
+          <span class="project-status progress">Under development</span>
+        </div>
+
+        <h3>West Scouts Uganda</h3>
+        <p>
+          A developing digital platform to strengthen
+          visibility and communication for scouting
+          in the region.
+        </p>
+        <span class="project-link">View project ↗</span>
+      </a>
+
+      <a class="project-card"
+         href="https://respectfamily.org"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="project-top">
+          <div class="project-mark">RF</div>
+          <span class="project-status progress">Under development</span>
+        </div>
+
+        <h3>RespectFamily.org</h3>
+        <p>
+          A developing online presence for an initiative
+          focused on family and community values.
+        </p>
+        <span class="project-link">View project ↗</span>
+      </a>
+
+    </div>
+
+    <p class="project-note">
+      The All Eyes on Us Uganda website address has not yet
+      been confirmed, so its card currently leads to the
+      contact section.
+    </p>
+
+  </div>
+</section>
+
+<section id="process">
+  <div class="container">
+
+    <div class="section-head">
+      <span class="eyebrow">How we work</span>
+      <h2>A clear process from idea to launch.</h2>
+      <p class="section-intro">
+        Good digital work starts with understanding
+        the people who will use it and the problem
+        it needs to solve.
+      </p>
+    </div>
+
+    <div class="process-grid">
+
+      <div class="step">
+        <div class="step-number">01</div>
+        <h3>Understand</h3>
+        <p>
+          We discuss your goals, audience, challenges
+          and the results you need.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">02</div>
+        <h3>Plan & design</h3>
+        <p>
+          We shape the structure, user experience
+          and practical project plan.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">03</div>
+        <h3>Build & test</h3>
+        <p>
+          We develop the solution and test it across
+          devices and common use cases.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">04</div>
+        <h3>Launch & support</h3>
+        <p>
+          We help publish the work and provide support
+          for improvements and maintenance.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+
+    <div class="founder-card">
+
+      <div class="founder-avatar">  <img src="assets/founder-avatar.jpg" alt="Jarsila Paul"> </div>
+
+      <div>
+        <span class="eyebrow">Leadership</span>
+
+        <h2>Built with curiosity. Driven by solutions.</h2>
+
+        <h3>Jarsila Paul · Founder, JardevTech</h3>
+
+        <p>
+          JardevTech was founded with a commitment to making
+          useful technology more accessible to businesses
+          and organisations. We believe digital solutions
+          should be clear, dependable and designed to create
+          meaningful value.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <div class="container contact-grid">
+
+    <div>
+      <span class="eyebrow">Get in touch</span>
+
+      <h2>Have an idea? Let's build something useful.</h2>
+
+      <p class="section-intro">
+        Tell us what you are trying to achieve.
+        We will get back to you to discuss the right next step.
+      </p>
+
+      <div class="contact-details">
+
+        <div class="contact-item">
+          <span>✉</span>
+          <div>
+            <b>Email</b>
+            <a href="mailto:jardevtech@gmail.com">
+              jardevtech@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span>☎</span>
+          <div>
+            <b>Phone / WhatsApp</b>
+            <a href="https://wa.me/256709290191"
+               target="_blank"
+               rel="noopener noreferrer">
+              +256 709 290 191
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span>⌖</span>
+          <div>
+            <b>Location</b>
+            <span>Uganda · Serving clients locally and internationally</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+
+      <div class="form-row">
+
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name"
+                 type="text" placeholder="Full name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email"
+                 type="email" placeholder="you@example.com" required>
+        </div>
+
+      </div>
+
+      <div class="field">
+        <label for="service">What do you need?</label>
+
+        <select id="service" name="service" required>
+          <option value="">Select a service</option>
+          <option>Website development</option>
+          <option>Software or management system</option>
+          <option>Mobile application</option>
+          <option>UI / UX design</option>
+          <option>IT support or maintenance</option>
+          <option>Other digital solution</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="message">Tell us about your project</label>
+
+        <textarea id="message" name="message"
+          placeholder="A short description of what you have in mind..."
+          required></textarea>
+      </div>
+
+      <button class="btn btn-primary" type="submit">
+        Send enquiry ↗
+      </button>
+
+      <p class="form-hint">
+        This form opens your email application with your
+        message prepared. It does not send or store
+        information automatically.
+      </p>
+
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+
+    <div class="footer-main">
+
+      <div class="footer-brand">
+        <a class="brand" href="#home">
+          <img src="assets/logo.png" alt=""
+               onerror="this.style.display='none'">
+          <span>Jardev<span>Tech</span></span>
+        </a>
+
+        <p>
+          Thoughtful design. Practical technology.
+          Digital solutions that move you forward.
+        </p>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Our process</a>
+        <a href="#contact">Contact</a>
+        <a href="mailto:jardevtech@gmail.com">Email us</a>
+      </nav>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>
+        © <span id="year"></span> JardevTech. All rights reserved.
+      </span>
+
+      <span>Designed with purpose in Uganda.</span>
+    </div>
+
+  </div>
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/256709290191"
+   target="_blank"
+   rel="noopener noreferrer">
+  WhatsApp ↗
+</a>
+
+<script>
+const menuButton = document.getElementById("menuButton");
+const navigation = document.getElementById("navigation");
+
+function closeMenu() {
+  if (!menuButton || !navigation) return;
+
+  navigation.classList.remove("open");
+  menuButton.classList.remove("active");
+  menuButton.setAttribute("aria-expanded", "false");
+  menuButton.setAttribute("aria-label", "Open navigation");
+}
+
+// Mobile navigation
+if (menuButton && navigation) {
+
+  menuButton.addEventListener("click", () => {
+
+    const isOpen = navigation.classList.toggle("open");
+
+    menuButton.classList.toggle("active", isOpen);
+
+    menuButton.setAttribute(
+      "aria-expanded",
+      String(isOpen)
+    );
+
+    menuButton.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation" : "Open navigation"
+    );
+
+  });
+
+  // Close menu after clicking a navigation link
+  navigation.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", closeMenu);
+  });
+
+  // Close menu using Escape key
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") closeMenu();
+  });
+
+  // Close mobile navigation on desktop resize
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 700) closeMenu();
+  });
+}
+
+// Automatically update footer year
+const yearElement = document.getElementById("year");
+
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
+
+// Contact form: prepare an email
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+
+  contactForm.addEventListener("submit", event => {
+
+    event.preventDefault();
+
+    const formData = new FormData(contactForm);
+
+    const name = formData.get("name");
+    const email = formData.get("email");
+    const service = formData.get("service");
+    const message = formData.get("message");
+
+    const subject = encodeURIComponent(
+      "JardevTech project enquiry - " + service
+    );
+
+    const body = encodeURIComponent(
+      "Name: " + name +
+      "\nEmail: " + email +
+      "\nService: " + service +
+      "\n\nProject details:\n" + message
+    );
+
+    window.location.href =
+      "mailto:jardevtech@gmail.com?subject=" +
+      subject + "&body=" + body;
+
+  });
+
+}
+</script>
+
+</body>
+</html>
